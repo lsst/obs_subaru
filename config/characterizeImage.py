@@ -27,7 +27,3 @@ config.measurement.plugins["base_Jacobian"].pixelScale = 0.168
 if "ext_convolved_ConvolvedFlux" in config.measurement.plugins:
     names = config.measurement.plugins["ext_convolved_ConvolvedFlux"].getAllResultNames()
     config.measureApCorr.allowFailure += names
-
-if "ext_gaap_GaapFlux" in config.measurement.plugins:
-    names = config.measurement.plugins["ext_gaap_GaapFlux"].getAllGaapResultNames()
-    config.measureApCorr.allowFailure += names
